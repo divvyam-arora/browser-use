@@ -1,7 +1,7 @@
 {
   "name": "browser-use",
   "version": "1.0.0",
-  "description": "Schedule browser agents to do recurring web work for you.",
+  "description": "AutoBrowse — scheduled browser automations, inbox results, and email summaries.",
   "private": true,
   "scripts": {
     "dev": "next dev",

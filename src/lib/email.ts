@@ -12,7 +12,7 @@ export async function sendRunSummaryEmail({
 }) {
   const apiKey = process.env.RESEND_API_KEY;
   const appUrl = process.env.APP_URL ?? "http://localhost:3000";
-  const from = process.env.EMAIL_FROM ?? "Agent Reminders <onboarding@resend.dev>";
+  const from = process.env.EMAIL_FROM ?? "AutoBrowse <onboarding@resend.dev>";
   const link = `${appUrl}/inbox/${inboxItem.id}`;
 
   const subject = `${automation.name} is done`;
